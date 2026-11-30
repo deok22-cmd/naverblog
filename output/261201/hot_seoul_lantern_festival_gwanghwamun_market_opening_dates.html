@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>2026 서울 빛초롱축제 및 광화문광장 마켓 개막일과 미디어파사드 관람 명당 — 점등 시간과 크리스마스 마켓 동선</title>
+<style>
+  body { margin: 0; padding: 16px; background: #fff; font-family: 'Apple SD Gothic Neo', sans-serif; font-size: 16px; line-height: 1.9; color: #222; max-width: 780px; margin: 0 auto; }
+  h1 { font-size: 1.6em; font-weight: 800; border-bottom: 5px solid #388e3c; padding-bottom: 12px; color: #1b5e20; text-align: center; }
+  h2 { font-size: 1.2em; font-weight: 700; background: #e8f5e9; padding: 12px 15px; border-left: 6px solid #388e3c; margin-top: 50px; color: #1b5e20; }
+  h3 { font-size: 1.05em; font-weight: 700; color: #1b5e20; margin: 24px 0 8px; }
+  .intro-box { background: #f9fdf9; border: 2px solid #c8e6c9; padding: 25px; border-radius: 10px; margin: 30px 0; }
+  .info-table { width: 100%; margin: 20px 0; border-collapse: collapse; }
+  .info-table th { background: #388e3c; color: #fff; padding: 9px 12px; text-align: left; font-size: 0.9em; }
+  .info-table td { padding: 9px 12px; border-bottom: 1px solid #eee; font-size: 0.9em; }
+  .info-table tr:nth-child(even) td { background: #f1faf1; }
+  .img-area { margin: 30px 0; text-align: center; }
+  .img-placeholder { border: 2px dashed #c8e6c9; border-radius: 8px; padding: 20px; background: #f9fdf9; }
+  .ph-head { display: flex; justify-content: space-between; margin-bottom: 10px; font-weight: 700; color: #388e3c; font-size: 0.9em; }
+  .ph-file { font-size: 0.82em; color: #888; font-family: monospace; }
+  .prompt-text { font-size: 0.82em; color: #555; line-height: 1.6; text-align: left; white-space: pre-wrap; background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 10px; margin: 10px 0; }
+  .copy-btn { background: #388e3c; color: #fff; border: none; border-radius: 4px; padding: 6px 14px; font-size: 0.85em; cursor: pointer; }
+  .img-caption { font-size: 0.88em; color: #666; margin-top: 8px; font-style: italic; }
+  .info-box { background: #f9fdf9; border: 1px solid #c8e6c9; border-left: 4px solid #388e3c; padding: 15px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; }
+  .step-box { background: #fff; border: 1px solid #eee; border-left: 4px solid #388e3c; padding: 15px 20px; margin: 15px 0; }
+  .tip-box { background: #fff8e1; border-left: 4px solid #ffc107; padding: 15px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; }
+  .warn-box { background: #fff3e0; border-left: 4px solid #ff6b00; padding: 15px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; }
+  .recommend-area { background: #f8f9fa; border: 1px solid #eee; padding: 20px; margin: 40px 0; border-radius: 10px; }
+  .tag { display: inline-block; background: #f0f0f0; padding: 3px 10px; border-radius: 5px; margin: 3px; font-size: 0.85em; color: #666; border: 1px solid #ddd; }
+
+  /* ========================================================
+     🎨 다채널 인포그래픽 아키타입 CSS 시스템
+     ========================================= */
+  .infographic-box, [class*="infographic-"] {
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "맑은 고딕", "Noto Sans KR", sans-serif;
+  }
+  .infographic-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    border-bottom: 2px dashed #c8e6c9;
+    padding-bottom: 12px;
+  }
+  .infographic-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 1.1em;
+    color: #1b5e20;
+  }
+  .infographic-badge {
+    display: inline-block;
+    background: #388e3c;
+    color: #ffffff;
+    font-size: 0.75em;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+  }
+
+  /* 1. 비교 매트릭스 카드 (.infographic-compare-box) */
+  .infographic-compare-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .compare-grid {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .compare-col {
+    flex: 1;
+    min-width: 150px;
+    background: #fafafa;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 14px 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+  }
+  .compare-col.highlight {
+    background: #f9fdf9;
+    border: 1.5px solid #388e3c;
+  }
+  .compare-col-title {
+    font-size: 0.95em;
+    font-weight: 800;
+    color: #1b5e20;
+    margin-bottom: 6px;
+  }
+  .compare-col-badge {
+    display: inline-block;
+    background: #388e3c;
+    color: #fff;
+    font-size: 0.72em;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .compare-row {
+    font-size: 0.82em;
+    color: #444;
+    line-height: 1.55;
+    padding: 5px 0;
+    border-bottom: 1px dashed #eee;
+  }
+  .compare-row:last-child {
+    border-bottom: none;
+  }
+
+  /* 2. 일정/동선 타임라인 로드맵 (.infographic-timeline-box) */
+  .infographic-timeline-box {
+    background: #f9fdf9;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .timeline-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+  }
+  .timeline-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .timeline-badge {
+    background: #388e3c;
+    color: #ffffff;
+    font-size: 0.78em;
+    font-weight: 800;
+    padding: 4px 9px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .timeline-content {
+    flex: 1;
+  }
+  .timeline-title {
+    font-size: 0.92em;
+    font-weight: 700;
+    color: #1b5e20;
+    margin-bottom: 4px;
+  }
+  .timeline-desc {
+    font-size: 0.82em;
+    color: #555;
+    line-height: 1.5;
+  }
+
+  /* 3. 코스/난코스 전술 공략도 (.infographic-strategy-box) */
+  .infographic-strategy-box {
+    background: #ffffff;
+    border: 1.5px solid #ef4444;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(239,68,68,0.06);
+  }
+  .strategy-grid {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+  .strategy-col {
+    flex: 1;
+    min-width: 220px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 14px;
+  }
+  .strategy-col.solution {
+    background: #f9fdf9;
+    border: 1px solid #c8e6c9;
+  }
+  .hazard-tag {
+    display: inline-block;
+    background: #dc2626;
+    color: #fff;
+    font-size: 0.72em;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .safe-tag {
+    display: inline-block;
+    background: #16a34a;
+    color: #fff;
+    font-size: 0.72em;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+
+  /* 4. 실전 비용/예산 견적 영수증 (.infographic-receipt-box) */
+  .infographic-receipt-box {
+    background: #ffffff;
+    border: 2px dashed #9ca3af;
+    border-radius: 12px;
+    padding: 24px 22px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+  }
+  .receipt-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 16px;
+    font-size: 0.88em;
+  }
+  .receipt-table th {
+    background: #f3f4f6;
+    color: #374151;
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid #d1d5db;
+  }
+  .receipt-table td {
+    padding: 8px 10px;
+    border-bottom: 1px dashed #e5e7eb;
+    color: #4b5563;
+  }
+  .receipt-total {
+    background: #f9fdf9;
+    border-top: 2px solid #388e3c;
+    padding: 12px 16px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1em;
+    font-weight: 800;
+    color: #1b5e20;
+  }
+
+  /* 5. 필수 점검 & 준비물 체크리스트 (.infographic-checklist-box) */
+  .infographic-checklist-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .checklist-grid {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+  .checklist-col {
+    flex: 1;
+    min-width: 190px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px;
+  }
+  .checklist-item {
+    font-size: 0.82em;
+    color: #374151;
+    line-height: 1.5;
+    padding: 6px 0;
+    border-bottom: 1px dashed #eee;
+  }
+  .checklist-item:last-child {
+    border-bottom: none;
+  }
+
+  /* 6. 단계별 신청/절차 플로우차트 (.infographic-flow-box) */
+  .infographic-flow-box {
+    background: #f9fdf9;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .flow-steps {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin-top: 10px;
+  }
+  .flow-card {
+    flex: 1;
+    min-width: 130px;
+    background: #ffffff;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 12px 10px;
+    text-align: center;
+  }
+  .flow-step-num {
+    font-size: 0.72em;
+    font-weight: 800;
+    color: #388e3c;
+    background: #e8f5e9;
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+  }
+  .flow-title {
+    font-size: 0.88em;
+    font-weight: 700;
+    color: #1b5e20;
+    margin-bottom: 4px;
+  }
+  .flow-desc {
+    font-size: 0.78em;
+    color: #666;
+    line-height: 1.4;
+  }
+
+  /* 7. 4분할 핵심 수치 매트릭스 (.infographic-stat-box) */
+  .infographic-stat-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .stat-grid {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .stat-card {
+    flex: 1;
+    min-width: 130px;
+    background: #f9fdf9;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 14px 10px;
+    text-align: center;
+  }
+  .stat-icon { font-size: 1.6em; margin-bottom: 4px; }
+  .stat-label { font-size: 0.8em; color: #666; font-weight: 600; margin-bottom: 4px; }
+  .stat-value { font-size: 1.15em; font-weight: 800; color: #388e3c; }
+  .stat-sub { font-size: 0.75em; color: #777; margin-top: 2px; }
+
+  /* 8. 평가 지표 & 코스/제품 스코어카드 (.infographic-scorecard-box) */
+  .infographic-scorecard-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .scorecard-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .scorecard-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 10px 14px;
+  }
+  .score-label {
+    width: 110px;
+    font-size: 0.86em;
+    font-weight: 700;
+    color: #1b5e20;
+  }
+  .score-bar-bg {
+    flex: 1;
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .score-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #e8f5e9, #388e3c);
+    border-radius: 5px;
+  }
+  .score-value {
+    width: 45px;
+    text-align: right;
+    font-size: 0.9em;
+    font-weight: 800;
+    color: #388e3c;
+  }
+  .score-grade {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 0.72em;
+    font-weight: 800;
+    background: #e8f5e9;
+    color: #388e3c;
+  }
+
+  /* 9. 장단점 & 추천 vs 비추천 대조 카드 (.infographic-procon-box) */
+  .infographic-procon-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .procon-grid {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .pro-col {
+    flex: 1;
+    min-width: 220px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    padding: 14px;
+  }
+  .con-col {
+    flex: 1;
+    min-width: 220px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 14px;
+  }
+  .pro-badge {
+    display: inline-block;
+    background: #16a34a;
+    color: #fff;
+    font-size: 0.75em;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .con-badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #fff;
+    font-size: 0.75em;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .procon-item {
+    font-size: 0.82em;
+    color: #374151;
+    line-height: 1.5;
+    padding: 5px 0;
+    border-bottom: 1px dashed rgba(0,0,0,0.06);
+  }
+  .procon-item:last-child {
+    border-bottom: none;
+  }
+
+  /* 10. 핵심 질문 & 해법 Q&A 매트릭스 (.infographic-faq-box) */
+  .infographic-faq-box {
+    background: #f9fdf9;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .faq-card {
+    background: #ffffff;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .faq-q {
+    font-size: 0.88em;
+    font-weight: 800;
+    color: #1b5e20;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .faq-q-badge {
+    background: #388e3c;
+    color: #ffffff;
+    font-size: 0.72em;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+  .faq-a {
+    font-size: 0.82em;
+    color: #555;
+    line-height: 1.5;
+  }
+
+  /* 11. 진화형 범용 인포그래픽 프리미티브 (.infographic-custom-box) */
+  .infographic-custom-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .info-callout {
+    background: #f9fdf9;
+    border-left: 4px solid #388e3c;
+    padding: 10px 14px;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.84em;
+    color: #1b5e20;
+    line-height: 1.5;
+    margin: 8px 0;
+  }
+  .info-pill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0;
+  }
+  .info-pill {
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 4px 10px;
+    font-size: 0.78em;
+    font-weight: 600;
+    color: #374151;
+  }
+  .info-pill.active {
+    background: #e8f5e9;
+    border-color: #388e3c;
+    color: #388e3c;
+    font-weight: 700;
+  }
+</style>
+<script>
+function copyPrompt(id) {
+  const text = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.querySelector(`button[onclick="copyPrompt('${id}')"]`);
+    const orig = btn.innerText;
+    btn.innerText = '복사 완료!'; btn.style.background = '#27ae60';
+    setTimeout(() => { btn.innerText = orig; btn.style.background = '#388e3c'; }, 2000);
+  });
+}
+</script>
+</head>
+<body>
+<!-- hot-dday: 2026-12-11 | src: https://www.sto.or.kr -->
+<h1>2026 서울 빛초롱축제 및 광화문광장 마켓 개막일과 미디어파사드 관람 명당 — 점등 시간과 크리스마스 마켓 동선</h1>
+
+<div class="intro-box">
+  <strong>💡 2026 서울빛초롱축제 & 광화문광장 마켓 핵심 요약 3줄</strong><br><br>
+  1. <strong>2026년 12월 11일(금) 동시 개막 확정</strong>: 서울의 대표 겨울 야간 축제인 '제18회 서울빛초롱축제(청계천 일대)'와 '2026 광화문광장 크리스마스 마켓(광화문광장 남측)'이 12월 11일(금) 오후 6시 공식 점등식을 시작으로 화려한 막을 올립니다.<br><br>
+  2. <strong>매일 18:00~22:00 점등 & 전액 무료 관람</strong>: 별도의 입장료 없이 누구나 자유롭게 청계천 수변 한지 등(燈) 조형물, 광화문광장 15m 대형 트리, 세종문화회관 외벽 미디어파사드 쇼를 무료로 관람할 수 있습니다.<br><br>
+  3. <strong>광화문역 9번 출구 직결 & 마켓 최적 동선</strong>: 지하철 5호선 광화문역 해치마당 출구로 나오면 크리스마스 빌리지 마켓 부스(수공예 소품, 뱅쇼, 디저트)부터 청계천 빛의 터널까지 이어지는 3시간 완벽 도심 야경 데이트 코스가 완성됩니다.
+</div>
+
+<div class="img-area">
+  <div class="img-placeholder">
+    <div class="ph-head">
+      <span>📷 AI 대표 메인 썸네일 생성 영역</span>
+      <span class="ph-file">images/261201/5_hot_seoul_lantern_festival_gwanghwamun_market_opening_dates_1.png</span>
+    </div>
+    <pre class="prompt-text" id="prompt-5-1">A magical, festive winter evening photograph of Gwanghwamun Square and Cheonggyecheon Stream in downtown Seoul during the Seoul Lantern Festival and Christmas Market. In the foreground, Gwanghwamun Square glows with a towering 15-meter illuminated Christmas tree and charming wooden European-style holiday market chalets decorated with warm fairy lights, busy with joyful visitors in winter coats. Giant colorful Korean traditional Hanji paper lanterns float along the glistening Cheonggyecheon Stream water. In the background, spectacular high-tech media facade projection art illuminates the facade of the Sejong Center under the crisp night sky. Cinematic lighting, hyper-realistic, 8k resolution, ultra detailed urban nightlife photography, 1:1 aspect ratio.</pre>
+    <button class="copy-btn" onclick="copyPrompt('prompt-5-1')">📋 프롬프트 복사하기</button>
+  </div>
+  <div class="img-caption">화려한 빛 조형물과 크리스마스 마켓 부스가 어우러진 서울 광화문광장 야경 / AI 제작 이미지</div>
+</div>
+
+<h2>01 | 2026 서울 윈터페스타 개막 — 서울빛초롱축제와 광화문 마켓이 여는 겨울밤</h2>
+<p>
+연말연시가 다가오고 도심의 밤공기가 차가워질수록 서울의 심장부인 광화문과 청계천 일대는 그 어느 때보다 따스하고 화려한 빛의 마법에 빠져듭니다. 서울특별시와 서울관광재단이 주최·주관하는 '2026 서울빛초롱축제'와 '광화문광장 마켓'은 서울시 전역에서 펼쳐지는 초대형 겨울 축제 브랜드인 '서울 윈터페스타(Seoul Winter Festa)'의 핵심 앵커 행사입니다.<br><br>
+올해로 제18회를 맞이하는 서울빛초롱축제는 2026년 12월 11일(금요일) 저녁 6시 개막 점등식을 시작으로 2027년 1월 31일(일요일)까지 장장 52일간 청계천 일대를 환하게 밝힙니다. 동시에 광화문광장 남측 잔디광장과 세종로공원 일대에서 열리는 광화문광장 마켓은 12월 11일부터 2027년 1월 10일까지 약 한 달간 운영되며 유럽풍 크리스마스 빌리지의 낭만을 도심 한복판에 그대로 재현합니다.<br><br>
+한지(韓紙) 특유의 은은하고 따뜻한 빛을 머금은 전통 등 조형물과 최첨단 미디어아트, 거대한 홀로그램 키네틱 아트가 결합하여 전통과 현대가 공존하는 세계적인 야간 빛 축제의 위상을 유감없이 보여줍니다.
+</p>
+
+<!-- 인포그래픽 카드 1: 4분할 핵심 수치 매트릭스 -->
+
+<!-- 2번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="2026 서울빛초롱축제 및 광화문 마켓 4대 핵심 지표 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/5_hot_seoul_lantern_festival_gwanghwamun_market_opening_dates_2.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">2026 서울빛초롱축제 및 광화문 마켓 4대 핵심 지표 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>02 | 축제 운영 기간·점등 시간대·구간별 테마 — 52일간 이어지는 빛의 향연</h2>
+<p>
+축제를 완벽하게 즐기기 위해서는 두 행사의 운영 기간과 일일 점등 시간을 정확히 체크해야 합니다. 서울빛초롱축제(청계천)는 12월 11일부터 1월 31일까지, 광화문광장 마켓은 12월 11일부터 1월 10일까지로 마켓 부스의 종료 시점이 빛초롱축제보다 약 3주가량 빠르므로 크리스마스 소품과 먹거리 부스를 함께 즐기려면 가급적 12월 중에 방문하는 것이 좋습니다.<br><br>
+점등 시간은 매일 오후 6시 정각에 시작되어 밤 10시(22:00)까지 불을 밝힙니다. 특히 크리스마스 이브(12/24), 크리스마스 당일(12/25), 그리고 새해맞이 카운트다운이 열리는 12월 31일에는 방문객 편의를 위해 밤 11시 혹은 자정(24:00)까지 점등 시간을 탄력적으로 연장 운영할 예정입니다.<br><br>
+전시 구역은 크게 [1구역: 광화문광장 잔디마당(크리스마스 마켓 & 대형 미디어 트리)] → [2구역: 청계광장(상징 조형물 및 오프닝 에어리어)] → [3구역: 청계천 모전교~광통교(전통 한지 등 조형물)] → [4구역: 광통교~삼일교(현대 미디어아트 및 빛의 터널)]로 이어집니다.
+</p>
+
+<table class="info-table">
+  <tr>
+    <th>행사명</th><th>운영 기간</th><th>장소</th><th>일일 운영 시간</th><th>주요 프로그램</th>
+  </tr>
+  <tr>
+    <td><strong>서울빛초롱축제</strong></td>
+    <td>2026.12.11(금) ~ 2027.01.31(일)</td>
+    <td>청계천 (청계광장 ~ 삼일교)</td>
+    <td>18:00 ~ 22:00</td>
+    <td>한지 전통 등, 빛 조형물, 미디어 프로젝션</td>
+  </tr>
+  <tr>
+    <td><strong>광화문광장 마켓</strong></td>
+    <td>2026.12.11(금) ~ 2027.01.10(일)</td>
+    <td>광화문광장 남측 및 세종로공원</td>
+    <td>18:00 ~ 22:00</td>
+    <td>15m 대형 트리, 회전목마, 시즌 마켓 부스 80여 개</td>
+  </tr>
+  <tr>
+    <td><strong>서울라이트 광화문</strong></td>
+    <td>2026.12.11(금) ~ 2027.01.03(일)</td>
+    <td>세종문화회관, 광화문 월대 외벽</td>
+    <td>매시 정각 10분간 상영</td>
+    <td>초대형 외벽 미디어파사드 미디어아트 쇼</td>
+  </tr>
+</table>
+
+<h2>03 | 유럽풍 크리스마스 빌리지 — 광화문광장 마켓 15m 대형 트리와 회전목마</h2>
+<p>
+광화문광장 이순신 장군 동상 뒤편에서 세종대왕 동상으로 이어지는 광활한 보행로는 매년 겨울 따스한 목조 오두막(샬레)들이 빼곡하게 들어선 유럽풍 크리스마스 마켓으로 변신합니다. 2026년 마켓에는 엄격한 심사를 거쳐 선정된 80여 개의 소상공인 부스가 참여하여 수공예 가죽 공예품, 핸드메이드 도자기 캔들, 크리스마스 오너먼트, 따뜻한 니트 잡화 등 개성 넘치는 겨울 시즌 아이템을 선보입니다.<br><br>
+마켓의 정중앙에는 높이 15m에 달하는 초대형 '크리스마스 일루미네이션 트리'가 설치되어 황홀한 포토존을 형성합니다. 트리 주변으로는 환상적인 조명과 오르골 멜로디가 흘러나오는 '클래식 회전목마'가 설치되어 아이들과 연인들에게 마법 같은 추억을 선사합니다. 현장 마켓 구매 영수증(일정 금액 이상)을 제시하거나 사전 스탬프 투어를 완료하면 회전목마를 무료로 탑승할 수 있는 이벤트도 함께 진행됩니다.<br><br>
+식음료 부스 구역에서는 추운 겨울바람을 녹여줄 따뜻한 무알콜 뱅쇼(Vin Chaud), 시나몬 핫초코, 독일식 구운 소시지, 갓 구워낸 츄러스와 붕어빵 등 겨울철 대표 간식들이 판매되어 풍성한 오감 만족의 즐거움을 더합니다.
+</p>
+
+<!-- 인포그래픽 카드 2: 일정/동선 타임라인 로드맵 -->
+
+<!-- 3번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="서울빛초롱축제 & 마켓 3시간 최적 야경 데이트 로드맵 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/5_hot_seoul_lantern_festival_gwanghwamun_market_opening_dates_3.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">서울빛초롱축제 & 마켓 3시간 최적 야경 데이트 로드맵 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>04 | 세종문화회관 미디어파사드 — 압도적 빛의 캔버스와 최고 명당 3곳</h2>
+<p>
+축제의 또 다른 핵심 볼거리는 세종문화회관 대극장 전면 외벽을 거대한 스크린으로 삼아 펼쳐지는 '서울라이트 광화문(미디어파사드)'입니다. 국내외 정상급 미디어 아티스트들이 참여하여 초고화질 프로젝션 맵핑 기술로 서울의 역사와 미래, 겨울의 환상을 입체 영상으로 투사하는 예술 프로그램입니다.<br><br>
+미디어파사드 쇼는 축제 기간 매일 저녁 6시부터 10시까지 매시 정각마다 약 10~15분간 화려하게 상영됩니다. 외벽 굴곡에 맞춰 건물이 쪼개지거나 살아 움직이는 듯한 웅장한 영상과 입체 서라운드 음향이 어우러져 도심 한복판에서 압도적인 몰입감을 선사합니다.<br><br>
+이 미디어파사드를 가장 완벽하게 감상할 수 있는 첫 번째 명당은 '세종대왕 동상 우측 광장 벤치'입니다. 건축물 전체 파사드가 시야각 45도로 한눈에 들어오며 세종대왕상의 실루엣이 함께 걸쳐져 가장 서울다운 구도가 완성됩니다. 두 번째 명당은 '대한민국역사박물관 8층 옥상정원'으로, 광화문광장 전체의 야경과 미디어파사드를 높은 시선에서 내려다볼 수 있는 무료 개방 비밀 뷰포인트입니다.
+</p>
+
+<!-- 인포그래픽 카드 3: 비교 매트릭스 카드 -->
+
+<!-- 4번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="광화문광장 마켓 vs 청계천 서울빛초롱축제 테마 및 특성 비교 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/5_hot_seoul_lantern_festival_gwanghwamun_market_opening_dates_4.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">광화문광장 마켓 vs 청계천 서울빛초롱축제 테마 및 특성 비교 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>05 | 청계천 서울빛초롱 전시 구간 — 청계광장에서 삼일교까지 물길 산책</h2>
+<p>
+광화문광장에서 세종대로 사거리를 건너 청계광장으로 접어들면, 붉은색과 푸른색이 어우러진 클래스 올덴버그의 '스프링(소라탑)' 조형물 아래로 청계천 물길을 따라 펼쳐지는 빛초롱 전시가 시작됩니다. 청계광장 입구에서부터 삼일교까지 약 1.2km 구간의 물길 양옆과 수면 위로 수백 점의 아름다운 한지 등불이 설치되어 잔잔한 물결 위로 몽환적인 반영(Reflection)을 드리웁니다.<br><br>
+전통 한지 등은 철사로 뼈대를 잡고 전통 한지를 한 겹 한 겹 붙인 뒤 천연 염료로 채색하여 제작되는데, 일반 플라스틱 조명과는 비교할 수 없는 깊고 따뜻한 발색을 자랑합니다. 조선 시대 왕실 행렬, 십이지신 동물, 전래동화 속 주인공부터 현대의 인기 애니메이션 캐릭터까지 다채로운 테마의 등불들이 밤하늘을 수놓습니다.<br><br>
+특히 광통교와 장통교 아래 교각 하부에는 수천 개의 LED 광섬유를 드리운 '빛의 은하수 터널'이 조성되어 관람객들이 머리 위로 쏟아지는 별빛을 맞으며 걷는 듯한 황홀경을 선사합니다. 수변 산책로는 일방통행으로 관람 동선이 엄격히 통제되므로 안전요원의 안내에 따라 차분히 이동해야 합니다.
+</p>
+
+<!-- 인포그래픽 카드 4: 필수 점검 체크리스트 -->
+
+<!-- 5번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="도심 야간 빛축제 방문 필수 준비물 & 방한 체크리스트 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/5_hot_seoul_lantern_festival_gwanghwamun_market_opening_dates_5.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">도심 야간 빛축제 방문 필수 준비물 & 방한 체크리스트 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>06 | 대중교통 이용과 인근 공영주차장 — 주말 주차 대란 피하는 꿀팁</h2>
+<p>
+축제 기간 주말 저녁 세종대로와 종로 일대는 교통량이 폭증하여 도로가 거대한 주차장으로 변합니다. 따라서 자차를 이용하기보다는 지하철을 이용하는 것이 스트레스 없이 축제를 즐기는 최선의 방법입니다. 가장 빠른 경로는 지하철 5호선 광화문역으로, 9번 출구로 나오면 광화문광장 해치마당으로 직결되며, 5번 출구로 나오면 청계광장 입구로 바로 연결됩니다.<br><br>
+또한 1호선 종각역(5번 출구)이나 2호선 시청역(4번 출구)에서도 도보 5~7분이면 행사장 중심부에 닿을 수 있어 지하철 호선별 분산 이동이 매우 용이합니다.<br><br>
+부득이하게 아이나 어르신을 동반하여 자차를 이용해야 할 경우에는 행사장 바로 밑에 위치한 '세종로 공영주차장(5분당 430원)'을 이용하거나, 주말 일일권 혜택이 적용되는 인근 빌딩 주차장(그랑서울, D타워, 교보빌딩)을 '모두의주차장' 등 모바일 앱으로 사전 예약하여 결제하는 것이 비용과 시간을 대폭 아끼는 요령입니다.
+</p>
+
+<!-- 인포그래픽 카드 5: 핵심 질문 Q&A 매트릭스 -->
+
+<!-- 6번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="서울빛초롱축제 및 광화문 마켓 자주 묻는 질문 TOP 3 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/5_hot_seoul_lantern_festival_gwanghwamun_market_opening_dates_6.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">서울빛초롱축제 및 광화문 마켓 자주 묻는 질문 TOP 3 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>07 | 광화문·종로 인근 심야 먹거리 — 추위를 녹여줄 노포 국밥과 낭만 카페</h2>
+<p>
+빛축제와 마켓을 둘러보며 2시간 넘게 찬 바람을 맞았다면, 인근의 유서 깊은 노포 골목에서 든든한 야식과 온기를 충전할 차례입니다. 광화문 북측 피맛골 골목과 종로 피맛골 일대에는 반세기 넘는 역사를 지닌 대한민국 국밥의 원조들이 자리하고 있습니다.<br><br>
+가장 대표적인 곳은 80년 전통의 '청진옥'으로, 신선한 선지와 양, 우거지를 푹 끓여낸 맑고 깊은 양선지해장국은 한 숟가락 뜨는 순간 얼어붙었던 몸속 장기까지 따뜻하게 풀어줍니다. 칼칼하고 깔끔한 국물 맛 덕분에 남녀노소 누구나 부담 없이 즐길 수 있습니다.<br><br>
+식사 후 따뜻한 커피 한 잔과 담소를 나누고 싶다면 청계천 변에 늘어선 뷰 좋은 카페나 서촌 한옥 골목의 조용한 티하우스를 찾아보세요. 한옥 서까래 아래서 은은한 백차나 유자차를 마시며 광화문의 겨울밤을 곱씹어보는 것은 서울 도심 여행자만이 누릴 수 있는 특별한 호사입니다.
+</p>
+
+<h2>08 | 안전 관람 에티켓과 관람객 분산 밀집 사고 예방 수칙</h2>
+<p>
+서울빛초롱축제와 광화문 마켓은 수백만 명이 다녀가는 전국 최대 규모의 야외 축제인 만큼 안전 관람 수칙을 철저히 준수해야 합니다. 특히 주말 저녁 7시부터 9시 사이 피크 시간대에는 청계천 모전교와 광통교 일대에 관람객이 집중되므로 현장 안전요원의 일방통행 유도선을 반드시 따라야 합니다.<br><br>
+사진 촬영을 위해 관람 통로 한가운데 멈춰 서서 보행 흐름을 막거나, 수변 석축 난간에 올라앉는 위험한 행위는 엄격히 금지됩니다. 청계천 수심은 얕지만 겨울철 수온이 매우 낮고 바닥이 미끄러우므로 아이들의 손을 꼭 잡고 걸어야 합니다.<br><br>
+인파가 지나치게 붐빌 때는 청계광장 메인 스팟을 피해 상대적으로 한산한 광통교~삼일교 구간부터 역방향으로 여유 있게 관람을 시작하는 것도 현명한 혼잡 회피 전략입니다.
+</p>
+
+<h2>09 | 서울의 겨울밤을 밝히는 온기의 불빛 — 2026 서울빛초롱축제로 오세요</h2>
+<p>
+2026 서울빛초롱축제와 광화문광장 마켓은 얼어붙은 도심의 겨울을 가장 로맨틱하고 따뜻한 빛의 온기로 가득 채워주는 서울 최고의 선물입니다. 유구한 역사를 품은 고궁의 야경과 현대적인 빌딩 숲, 그리고 물길을 따라 흐르는 은은한 한지 등불과 크리스마스 캐롤의 조화는 오직 서울에서만 경험할 수 있는 독보적인 야간 관광의 정수입니다.<br><br>
+한 해를 마무리하고 새로운 희망을 맞이하는 12월, 소중한 사람들의 손을 잡고 반짝이는 광화문과 청계천의 빛길을 걸어보세요. 어둠을 밝히는 수천 개의 등불이 여러분의 마음속에도 따뜻한 위로와 꺼지지 않는 희망의 불꽃을 선물해 줄 것입니다.
+</p>
+
+<div class="recommend-area">
+  <strong>📌 함께 읽으면 좋은 초겨울 힐링 여행 & 생활 정보</strong><br><br>
+  · <a href="../261120/hot_ski_resort_opening_dates_earlybird_season_ticket_discount.html">2026 전국 주요 스키장 개장일과 얼리버드 시즌권·리프트권 할인권 오픈 시점</a><br>
+  · <a href="../261120/local_incheon_airport_emergency_passport_single_issue_fee_time.html">해외여행 긴급여권(단수여권) 인천공항 당일 발급 조건과 수수료·소요시간 — 영사민원센터 위치와 구비서류</a>
+</div>
+
+<div class="tags">
+  <span class="tag">#2026서울빛초롱축제</span>
+  <span class="tag">#광화문광장마켓</span>
+  <span class="tag">#서울빛초롱축제개막일</span>
+  <span class="tag">#크리스마스마켓</span>
+  <span class="tag">#서울라이트광화문</span>
+  <span class="tag">#미디어파사드명당</span>
+  <span class="tag">#청계천등불축제</span>
+  <span class="tag">#서울겨울데이트</span>
+  <span class="tag">#서울야경명소</span>
+  <span class="tag">#서울윈터페스타</span>
+</div>
+
+</body>
+</html>

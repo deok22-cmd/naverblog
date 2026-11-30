@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>기름보일러·가스보일러 겨울철 외출모드 vs 예약모드 vs 실내온도 — 한겨울 난방비 아끼는 설정법 비교</title>
+<style>
+  body { margin: 0; padding: 16px; background: #fff; font-family: 'Apple SD Gothic Neo', sans-serif; font-size: 16px; line-height: 1.9; color: #222; max-width: 780px; margin: 0 auto; }
+  h1 { font-size: 1.6em; font-weight: 800; border-bottom: 5px solid #388e3c; padding-bottom: 12px; color: #1b5e20; text-align: center; }
+  h2 { font-size: 1.2em; font-weight: 700; background: #e8f5e9; padding: 12px 15px; border-left: 6px solid #388e3c; margin-top: 50px; color: #1b5e20; }
+  h3 { font-size: 1.05em; font-weight: 700; color: #1b5e20; margin: 24px 0 8px; }
+  .intro-box { background: #f9fdf9; border: 2px solid #c8e6c9; padding: 25px; border-radius: 10px; margin: 30px 0; }
+  .info-table { width: 100%; margin: 20px 0; border-collapse: collapse; }
+  .info-table th { background: #388e3c; color: #fff; padding: 9px 12px; text-align: left; font-size: 0.9em; }
+  .info-table td { padding: 9px 12px; border-bottom: 1px solid #eee; font-size: 0.9em; }
+  .info-table tr:nth-child(even) td { background: #f1faf1; }
+  .img-area { margin: 30px 0; text-align: center; }
+  .img-placeholder { border: 2px dashed #c8e6c9; border-radius: 8px; padding: 20px; background: #f9fdf9; }
+  .ph-head { display: flex; justify-content: space-between; margin-bottom: 10px; font-weight: 700; color: #388e3c; font-size: 0.9em; }
+  .ph-file { font-size: 0.82em; color: #888; font-family: monospace; }
+  .prompt-text { font-size: 0.82em; color: #555; line-height: 1.6; text-align: left; white-space: pre-wrap; background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 10px; margin: 10px 0; }
+  .copy-btn { background: #388e3c; color: #fff; border: none; border-radius: 4px; padding: 6px 14px; font-size: 0.85em; cursor: pointer; }
+  .img-caption { font-size: 0.88em; color: #666; margin-top: 8px; font-style: italic; }
+  .info-box { background: #f9fdf9; border: 1px solid #c8e6c9; border-left: 4px solid #388e3c; padding: 15px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; }
+  .step-box { background: #fff; border: 1px solid #eee; border-left: 4px solid #388e3c; padding: 15px 20px; margin: 15px 0; }
+  .tip-box { background: #fff8e1; border-left: 4px solid #ffc107; padding: 15px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; }
+  .warn-box { background: #fff3e0; border-left: 4px solid #ff6b00; padding: 15px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; }
+  .recommend-area { background: #f8f9fa; border: 1px solid #eee; padding: 20px; margin: 40px 0; border-radius: 10px; }
+  .tag { display: inline-block; background: #f0f0f0; padding: 3px 10px; border-radius: 5px; margin: 3px; font-size: 0.85em; color: #666; border: 1px solid #ddd; }
+
+  /* ========================================================
+     🎨 다채널 인포그래픽 아키타입 CSS 시스템
+     ========================================= */
+  .infographic-box, [class*="infographic-"] {
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "맑은 고딕", "Noto Sans KR", sans-serif;
+  }
+  .infographic-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    border-bottom: 2px dashed #c8e6c9;
+    padding-bottom: 12px;
+  }
+  .infographic-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 1.1em;
+    color: #1b5e20;
+  }
+  .infographic-badge {
+    display: inline-block;
+    background: #388e3c;
+    color: #ffffff;
+    font-size: 0.75em;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+  }
+
+  /* 1. 비교 매트릭스 카드 (.infographic-compare-box) */
+  .infographic-compare-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .compare-grid {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .compare-col {
+    flex: 1;
+    min-width: 150px;
+    background: #fafafa;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 14px 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+  }
+  .compare-col.highlight {
+    background: #f9fdf9;
+    border: 1.5px solid #388e3c;
+  }
+  .compare-col-title {
+    font-size: 0.95em;
+    font-weight: 800;
+    color: #1b5e20;
+    margin-bottom: 6px;
+  }
+  .compare-col-badge {
+    display: inline-block;
+    background: #388e3c;
+    color: #fff;
+    font-size: 0.72em;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .compare-row {
+    font-size: 0.82em;
+    color: #444;
+    line-height: 1.55;
+    padding: 5px 0;
+    border-bottom: 1px dashed #eee;
+  }
+  .compare-row:last-child {
+    border-bottom: none;
+  }
+
+  /* 2. 일정/동선 타임라인 로드맵 (.infographic-timeline-box) */
+  .infographic-timeline-box {
+    background: #f9fdf9;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .timeline-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+  }
+  .timeline-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .timeline-badge {
+    background: #388e3c;
+    color: #ffffff;
+    font-size: 0.78em;
+    font-weight: 800;
+    padding: 4px 9px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .timeline-content {
+    flex: 1;
+  }
+  .timeline-title {
+    font-size: 0.92em;
+    font-weight: 700;
+    color: #1b5e20;
+    margin-bottom: 4px;
+  }
+  .timeline-desc {
+    font-size: 0.82em;
+    color: #555;
+    line-height: 1.5;
+  }
+
+  /* 3. 코스/난코스 전술 공략도 (.infographic-strategy-box) */
+  .infographic-strategy-box {
+    background: #ffffff;
+    border: 1.5px solid #ef4444;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(239,68,68,0.06);
+  }
+  .strategy-grid {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+  .strategy-col {
+    flex: 1;
+    min-width: 220px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 14px;
+  }
+  .strategy-col.solution {
+    background: #f9fdf9;
+    border: 1px solid #c8e6c9;
+  }
+  .hazard-tag {
+    display: inline-block;
+    background: #dc2626;
+    color: #fff;
+    font-size: 0.72em;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .safe-tag {
+    display: inline-block;
+    background: #16a34a;
+    color: #fff;
+    font-size: 0.72em;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+
+  /* 4. 실전 비용/예산 견적 영수증 (.infographic-receipt-box) */
+  .infographic-receipt-box {
+    background: #ffffff;
+    border: 2px dashed #9ca3af;
+    border-radius: 12px;
+    padding: 24px 22px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+  }
+  .receipt-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 16px;
+    font-size: 0.88em;
+  }
+  .receipt-table th {
+    background: #f3f4f6;
+    color: #374151;
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid #d1d5db;
+  }
+  .receipt-table td {
+    padding: 8px 10px;
+    border-bottom: 1px dashed #e5e7eb;
+    color: #4b5563;
+  }
+  .receipt-total {
+    background: #f9fdf9;
+    border-top: 2px solid #388e3c;
+    padding: 12px 16px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1em;
+    font-weight: 800;
+    color: #1b5e20;
+  }
+
+  /* 5. 필수 점검 & 준비물 체크리스트 (.infographic-checklist-box) */
+  .infographic-checklist-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .checklist-grid {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+  .checklist-col {
+    flex: 1;
+    min-width: 190px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px;
+  }
+  .checklist-item {
+    font-size: 0.82em;
+    color: #374151;
+    line-height: 1.5;
+    padding: 6px 0;
+    border-bottom: 1px dashed #eee;
+  }
+  .checklist-item:last-child {
+    border-bottom: none;
+  }
+
+  /* 6. 단계별 신청/절차 플로우차트 (.infographic-flow-box) */
+  .infographic-flow-box {
+    background: #f9fdf9;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .flow-steps {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin-top: 10px;
+  }
+  .flow-card {
+    flex: 1;
+    min-width: 130px;
+    background: #ffffff;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 12px 10px;
+    text-align: center;
+  }
+  .flow-step-num {
+    font-size: 0.72em;
+    font-weight: 800;
+    color: #388e3c;
+    background: #e8f5e9;
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+  }
+  .flow-title {
+    font-size: 0.88em;
+    font-weight: 700;
+    color: #1b5e20;
+    margin-bottom: 4px;
+  }
+  .flow-desc {
+    font-size: 0.78em;
+    color: #666;
+    line-height: 1.4;
+  }
+
+  /* 7. 4분할 핵심 수치 매트릭스 (.infographic-stat-box) */
+  .infographic-stat-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .stat-grid {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .stat-card {
+    flex: 1;
+    min-width: 130px;
+    background: #f9fdf9;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 14px 10px;
+    text-align: center;
+  }
+  .stat-icon { font-size: 1.6em; margin-bottom: 4px; }
+  .stat-label { font-size: 0.8em; color: #666; font-weight: 600; margin-bottom: 4px; }
+  .stat-value { font-size: 1.15em; font-weight: 800; color: #388e3c; }
+  .stat-sub { font-size: 0.75em; color: #777; margin-top: 2px; }
+
+  /* 8. 평가 지표 & 코스/제품 스코어카드 (.infographic-scorecard-box) */
+  .infographic-scorecard-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .scorecard-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .scorecard-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 10px 14px;
+  }
+  .score-label {
+    width: 110px;
+    font-size: 0.86em;
+    font-weight: 700;
+    color: #1b5e20;
+  }
+  .score-bar-bg {
+    flex: 1;
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .score-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #e8f5e9, #388e3c);
+    border-radius: 5px;
+  }
+  .score-value {
+    width: 45px;
+    text-align: right;
+    font-size: 0.9em;
+    font-weight: 800;
+    color: #388e3c;
+  }
+  .score-grade {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 0.72em;
+    font-weight: 800;
+    background: #e8f5e9;
+    color: #388e3c;
+  }
+
+  /* 9. 장단점 & 추천 vs 비추천 대조 카드 (.infographic-procon-box) */
+  .infographic-procon-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .procon-grid {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .pro-col {
+    flex: 1;
+    min-width: 220px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    padding: 14px;
+  }
+  .con-col {
+    flex: 1;
+    min-width: 220px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 14px;
+  }
+  .pro-badge {
+    display: inline-block;
+    background: #16a34a;
+    color: #fff;
+    font-size: 0.75em;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .con-badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #fff;
+    font-size: 0.75em;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .procon-item {
+    font-size: 0.82em;
+    color: #374151;
+    line-height: 1.5;
+    padding: 5px 0;
+    border-bottom: 1px dashed rgba(0,0,0,0.06);
+  }
+  .procon-item:last-child {
+    border-bottom: none;
+  }
+
+  /* 10. 핵심 질문 & 해법 Q&A 매트릭스 (.infographic-faq-box) */
+  .infographic-faq-box {
+    background: #f9fdf9;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .faq-card {
+    background: #ffffff;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .faq-q {
+    font-size: 0.88em;
+    font-weight: 800;
+    color: #1b5e20;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .faq-q-badge {
+    background: #388e3c;
+    color: #ffffff;
+    font-size: 0.72em;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+  .faq-a {
+    font-size: 0.82em;
+    color: #555;
+    line-height: 1.5;
+  }
+
+  /* 11. 진화형 범용 인포그래픽 프리미티브 (.infographic-custom-box) */
+  .infographic-custom-box {
+    background: #ffffff;
+    border: 1.5px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin: 35px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .info-callout {
+    background: #f9fdf9;
+    border-left: 4px solid #388e3c;
+    padding: 10px 14px;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.84em;
+    color: #1b5e20;
+    line-height: 1.5;
+    margin: 8px 0;
+  }
+  .info-pill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0;
+  }
+  .info-pill {
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 4px 10px;
+    font-size: 0.78em;
+    font-weight: 600;
+    color: #374151;
+  }
+  .info-pill.active {
+    background: #e8f5e9;
+    border-color: #388e3c;
+    color: #388e3c;
+    font-weight: 700;
+  }
+</style>
+<script>
+function copyPrompt(id) {
+  const text = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.querySelector(`button[onclick="copyPrompt('${id}')"]`);
+    const orig = btn.innerText;
+    btn.innerText = '복사 완료!'; btn.style.background = '#27ae60';
+    setTimeout(() => { btn.innerText = orig; btn.style.background = '#388e3c'; }, 2000);
+  });
+}
+</script>
+</head>
+<body>
+<h1>기름보일러·가스보일러 겨울철 외출모드 vs 예약모드 vs 실내온도 — 한겨울 난방비 아끼는 설정법 비교</h1>
+
+<div class="intro-box">
+  <strong>💡 한겨울 보일러 난방비 절약 & 모드 설정 3줄 핵심 요약</strong><br><br>
+  1. <strong>'외출모드'의 치명적 함정</strong>: 대부분의 보일러 제조사(경동·귀뚜라미·린나이 등)의 외출모드는 '동파 방지(실내 8~10℃ 수준 유지)' 기능이므로, 단기 외출 시 외출모드를 누르면 바닥 난방수가 차갑게 식어 귀가 후 재가동할 때 가스·등유 소비량이 폭증합니다.<br><br>
+  2. <strong>주택 단열 수준별 맞춤 세팅</strong>: 단열이 잘된 아파트는 '실내온도(20~22℃)' 고정 세팅이 가장 경제적이지만, 외풍이 있는 구축 빌라나 전원 단독주택은 센서 오작동을 피하기 위해 '온돌모드(방바닥 수온 50~60℃)' 또는 '예약모드(2~3시간당 20~30분 가동)'를 써야 난방비를 최대 30% 절감할 수 있습니다.<br><br>
+  3. <strong>밸브 완전 잠금 금지 & 미세 유량 조절</strong>: 안 쓰는 방의 분배기 밸브를 완전히 잠그면 결로와 편난방, 배관 동파 위험이 커지므로 70~80%만 잠그고 살짝 열어두는 미세 유량 조절이 안전합니다.
+</div>
+
+<div class="img-area">
+  <div class="img-placeholder">
+    <div class="ph-head">
+      <span>📷 AI 대표 메인 썸네일 생성 영역</span>
+      <span class="ph-file">images/261201/6_house_boiler_winter_mode_comparison_heating_cost_saving_1.png</span>
+    </div>
+    <pre class="prompt-text" id="prompt-6-1">A modern, realistic cozy indoor lifestyle photograph showing a sleek digital wall thermostat controller on a clean white wall of a warm Korean home during winter. The digital screen displays a comfortable 21 degrees Celsius with orange warm indicator lights. In the soft-focus background, a comfortable living room with wooden flooring, a plush warm rug, and large insulated double-pane windows showing frosty winter trees outside under warm indoor lighting. High resolution, 8k, professional interior architectural photography, clean and modern aesthetic, 1:1 aspect ratio.</pre>
+    <button class="copy-btn" onclick="copyPrompt('prompt-6-1')">📋 프롬프트 복사하기</button>
+  </div>
+  <div class="img-caption">겨울철 난방비 절약을 위한 실내 온도조절기 적정 온도 세팅과 실내 전경 / AI 제작 이미지</div>
+</div>
+
+<h2>01 | 수은주 영하권 진입 — 겨울철 난방비 폭탄을 부르는 보일러 조작의 오해</h2>
+<p>
+아침저녁으로 매서운 한파가 몰아치고 수은주가 영하 10℃ 안팎으로 곤두박질치는 본격적인 동절기에 접어들면, 매달 날아오는 도시가스 요금 고지서나 기름보일러 등유 주문 영수증을 받아 드는 서민들의 마음은 무겁기만 합니다. 최근 몇 년간 누적된 에너지 원자재 가격 상승으로 인해 난방 단가가 크게 오르면서, 평소와 똑같이 보일러를 가동했다가 전달 대비 2배에서 3배에 달하는 '난방비 폭탄'을 맞았다는 하소연이 잇따르고 있습니다.<br><br>
+하지만 많은 가정에서 난방비를 아끼겠다고 무심코 행하는 잘못된 보일러 조작 습관이 오히려 연료 소비를 기하급수적으로 늘리는 주범이 되고 있습니다. 대표적인 사례가 출근할 때 보일러를 완전히 꺼버리거나, 습관적으로 '외출모드' 버튼을 누르고 나가는 행동입니다.<br><br>
+보일러는 실내 공기나 차갑게 식어버린 방바닥 난방수(물)의 온도를 영하권에서 다시 20℃ 이상으로 끌어올릴 때 전체 연료의 70% 이상을 집중적으로 소모합니다. 따라서 보일러의 작동 원리와 우리 집의 건축적 단열 특성(아파트 vs 전원주택, 신축 vs 구축)을 정확히 이해하고 상황에 맞는 최적의 운전 모드를 설정하는 것만으로도 실내 온기를 온전히 유지하면서 난방비를 20~30% 이상 획기적으로 줄일 수 있습니다.
+</p>
+
+<!-- 인포그래픽 카드 1: 4분할 핵심 수치 매트릭스 -->
+
+<!-- 2번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="겨울철 보일러 난방비 절약 4대 핵심 지표 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/6_house_boiler_winter_mode_comparison_heating_cost_saving_2.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">겨울철 보일러 난방비 절약 4대 핵심 지표 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>02 | '외출모드'의 치명적인 진실 — 보일러 제조사가 설계한 진짜 기능과 함정</h2>
+<p>
+대부분의 소비자가 보일러 조절기에 선명하게 박힌 '외출' 버튼을 보며 '외출할 때 에너지를 절약해 주는 스마트한 모드'라고 믿고 있습니다. 그러나 이것은 보일러의 기계적 메커니즘을 오해한 데서 비롯된 가장 치명적인 착각입니다. 경동나비엔, 귀뚜라미, 린나이, 대성쎌틱 등 국내 주요 보일러 제조사들이 설계한 외출모드의 본래 기술적 목적은 '에너지 절약'이 아니라 '한겨울 배관 동파 방지(Frost Protection)'입니다.<br><br>
+실제로 외출모드를 가동하면 보일러는 실내 온도가 8℃에서 10℃ 이하(제조사별 상이)로 떨어지기 전까지는 버너를 일절 점화하지 않고 대기합니다. 즉, 아침에 출근하면서 외출모드를 누르면 온종일 난방이 완전히 멈추어 귀가했을 때 방바닥의 온수가 얼음장처럼 차갑게 식어버립니다.<br><br>
+퇴근 후 얼어붙은 집을 덥히기 위해 보일러를 24~25℃로 급하게 올리면, 차가워진 수십 리터의 배관 난방수를 한꺼번에 가열하기 위해 보일러가 100% 풀 파워(최대 연소)로 2~3시간 동안 쉼 없이 돌아갑니다. 이 과정에서 소비되는 가스나 등유의 양은 낮 동안 미세하게 온기를 유지했을 때보다 훨씬 막대합니다. 따라서 출근이나 하루 반나절 정도의 일상적인 외출 시에는 외출모드를 누르지 말고, 평소 설정온도에서 2~3℃만 살짝 낮추어 두고 나가는 것이 실제 난방비를 아끼는 정석입니다.
+</p>
+
+<!-- 인포그래픽 카드 2: 단계별 절차 플로우차트 -->
+
+<!-- 3번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="외출 시간대별 올바른 보일러 조작 4단계 플로우차트 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/6_house_boiler_winter_mode_comparison_heating_cost_saving_3.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">외출 시간대별 올바른 보일러 조작 4단계 플로우차트 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>03 | 주택 구조별 3대 운전 모드 전격 비교 — 실내온도 vs 온돌모드 vs 예약모드</h2>
+<p>
+온도조절기(룸콘)에 탑재된 '실내온도 모드', '온돌(난방수) 모드', '예약(타이머) 모드'는 집의 단열 환경에 따라 극과 극의 효율을 나타냅니다. 잘못된 모드를 선택하면 보일러가 24시간 내내 헛돌아 가스비가 낭비되거나, 반대로 바닥은 펄펄 끓는데 공기는 차가운 기현상이 발생합니다.<br><br>
+첫째, <strong>실내온도 모드</strong>는 조절기 하단에 내장된 '공기 온도 센서'가 주변 실내 공기를 측정하여 작동합니다. 벽체 단열이 우수하고 시스템 이중창이 시공된 신축 아파트나 단열이 잘된 빌라에 가장 적합합니다. 목표 온도를 20~22℃로 설정해 두면 쾌적한 환경이 유지됩니다. 하지만 외풍이 심한 구축 주택이나 조절기 밑에 문풍지 틈새바람이 부는 곳에 실내온도 모드를 쓰면, 바닥은 이미 뜨거운데도 공기 온도가 오르지 않아 보일러가 과열 가동되는 치명적 단점이 있습니다.<br><br>
+둘째, <strong>온돌(난방수) 모드</strong>는 공기 온도가 아니라 방바닥 배관 속을 흐르는 '물(난방수)의 온도'를 측정하여 제어합니다. 조절기 화면에 40~80℃ 사이의 높은 숫자가 뜨는 것이 바로 수온입니다. 외풍이 심한 전원주택, 단독주택, 구축 빌라, 원룸에서는 외부 공기에 영향을 받지 않는 온돌모드가 가장 안정적입니다. 한겨울에는 55~65℃, 초겨울에는 50℃ 안팎으로 세팅하면 일정한 바닥 온도를 유지할 수 있습니다.<br><br>
+셋째, <strong>예약(타이머) 모드</strong>는 온도와 상관없이 시간 간격으로 보일러를 켜고 끄는 방식입니다. 예를 들어 '3시간 예약'으로 맞추면 3시간마다 20~30분간 보일러가 가동되고 꺼지기를 반복합니다. 단열이 극도로 취약하여 온도 센서가 제 역할을 못 하거나, 기름보일러를 사용하는 농가주택에서 등유 소비량을 결정론적으로 통제하고자 할 때 가장 경제적인 모드입니다.
+</p>
+
+<!-- 인포그래픽 카드 3: 비교 매트릭스 카드 -->
+
+<!-- 4번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="주택 구조 및 단열 환경별 보일러 3대 모드 최적 세팅표 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/6_house_boiler_winter_mode_comparison_heating_cost_saving_4.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">주택 구조 및 단열 환경별 보일러 3대 모드 최적 세팅표 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>04 | 기름보일러 vs 가스보일러(콘덴싱) 열효율 특성과 유지 관리 비법</h2>
+<p>
+전원주택이나 시골 농가에서 주로 사용하는 '기름(등유)보일러'와 도시 지역의 '도시가스(LNG) 콘덴싱 보일러'는 연료의 성질과 연소 메커니즘이 전혀 다릅니다. 가스 콘덴싱 보일러는 배기가스로 버려지는 잠열(수증기 열)을 한 번 더 흡수하여 열효율을 92% 이상으로 끌어올리는 친환경 기기입니다. 낮은 온도로 난방수를 장시간 천천히 순환시킬 때 잠열 회수율이 극대화되므로 급격한 고온 설정보다는 21℃ 안팎의 꾸준한 연속 운전이 유리합니다.<br><br>
+반면 기름보일러는 실내등유를 노즐에서 고압으로 분사하여 연소시키는 구조로, 가동 초기에 그을음과 매연이 발생할 수 있습니다. 특히 기름보일러는 버너 노즐과 연료 여과기(기름 필터)에 찌꺼기가 쌓이면 불완전 연소가 발생하여 등유 소비량이 15% 이상 급증하고 점화 불량 에러가 발생합니다. 매년 겨울이 시작되기 전 기름 탱크 하부의 수분을 빼내고 연료 필터를 청소하거나 교체해 주는 것이 필수적입니다.<br><br>
+또한 기름보일러는 순환펌프의 힘으로 난방수를 밀어내므로 펌프 고착 현상이 없는지 확인해야 하며, 보일러실이 주로 외부에 노출되어 있어 급수 배관과 필터 주변의 보온재 시공을 가스보일러보다 두 배 이상 두껍게 마감해야 합니다.
+</p>
+
+<h2>05 | 안 쓰는 방 분배기 밸브 조절법 — 완전 차단이 부르는 편난방과 결로</h2>
+<p>
+난방비를 줄이기 위해 싱크대 밑이나 보일러실에 있는 난방 분배기를 열고, 드레스룸이나 손님방 등 사람이 잘 머물지 않는 방의 밸브를 꽉 잠가버리는 가정이 많습니다. 그러나 방 밸브를 '완전히 100% 잠그는 것'은 심각한 부작용을 초래할 수 있습니다.<br><br>
+첫째, 밸브가 완전히 닫힌 방은 실내 온도가 영하로 떨어지며 외벽에 심각한 '결로와 곰팡이'가 발생하여 벽지와 장판을 망가뜨립니다. 심한 한파에는 바닥 속 배관이 그대로 얼어 터지는 동파 사고로 이어져 수백만 원의 누수 공사비를 치르게 됩니다. 둘째, 특정 밸브를 잠그면 난방수가 나머지 열린 방으로만 쏠리면서 유량 불균형으로 인한 '편난방'과 소음(배관 충격음)이 발생합니다.<br><br>
+따라서 올바른 분배기 조절법은 완전히 잠그는 것이 아니라 '70~80%만 잠그고 20~30%는 살짝 열어두는 미세 유량 조절'입니다. 바닥에 온기가 은은하게 통할 정도로 난방수를 미세하게 순환시켜 주어야 방 안의 결로를 예방하고 보일러 순환 모터의 과부하를 막으면서 난방 면적을 실질적으로 줄이는 절약 효과를 거둘 수 있습니다.
+</p>
+
+<!-- 인포그래픽 카드 4: 점검 & 준비물 체크리스트 -->
+
+<!-- 5번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="동절기 보일러실 안전 및 배관 점검 체크리스트 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/6_house_boiler_winter_mode_comparison_heating_cost_saving_5.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">동절기 보일러실 안전 및 배관 점검 체크리스트 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>06 | 배관 속 공기빼기와 직수관 동파 방지 — 열효율 극대화 자가정비</h2>
+<p>
+보일러를 몇 시간째 틀어놓아도 방바닥의 특정 부위만 차갑거나 배관에서 꿀렁거리는 물소리가 들린다면 배관 내부에 공기(에어)가 가득 차 난방수 순환을 가로막고 있을 확률이 99%입니다. 난방 배관에 찬 공기는 단열재 역할을 하여 열전달을 방해하므로 가스비만 낭비되는 원인이 됩니다.<br><br>
+배관 공기빼기는 전문가를 부르지 않고도 드라이버나 렌치 하나로 누구나 자가 정비할 수 있습니다. 보일러 가동을 멈추고 분배기 상단에 위치한 '퇴수 밸브(에어 코크)'에 투명 호스를 연결한 뒤 양동이를 받칩니다. 다른 방 밸브는 모두 잠그고 한 방씩 차례대로 밸브를 열어 에어 코크를 살짝 돌리면 치익 소리와 함께 공기와 녹물이 배출됩니다. 맑은 물이 끊김 없이 일정하게 흘러나올 때 코크를 잠그면 에어 빼기가 완료됩니다.<br><br>
+또한 영하 10℃ 이하 혹한기에는 난방 배관보다 차가운 수돗물이 들어오는 '직수·온수 배관'이 먼저 얼어붙습니다. 온수가 나오지 않는 사태를 막으려면 보일러실 배관에 KS 인증 보온재를 두껍게 감싸고, 취침 전 수전(수도꼭지)을 '온수 쪽'으로 돌려 물이 똑똑똑 가늘게 떨어지도록 미세 방류해 두는 것이 가장 확실한 예방법입니다.
+</p>
+
+<!-- 인포그래픽 카드 5: 핵심 질문 Q&A 매트릭스 -->
+
+<!-- 6번째 이미지: 자동 렌더링 인포그래픽 카드 -->
+<div class="img-area">
+<img alt="보일러 조작 및 난방비 절약 자주 묻는 질문 TOP 3 / 인포그래픽 카드 / 인포그래픽 카드" src="../../images/261201/6_house_boiler_winter_mode_comparison_heating_cost_saving_6.png" style="width:100%; border-radius:8px; display:block; margin:0 auto;"/>
+<div class="img-caption">보일러 조작 및 난방비 절약 자주 묻는 질문 TOP 3 / 인포그래픽 카드 / 인포그래픽 카드</div>
+</div>
+
+
+<h2>07 | 실내 단열의 삼총사 — 뽁뽁이·방풍 테이프·커튼으로 온기 3℃ 올리기</h2>
+<p>
+보일러 세팅만 완벽하게 맞춘다고 해서 난방비 절약이 완성되는 것은 아닙니다. 보일러가 만들어낸 소중한 열기가 창문과 문틈으로 빠져나가지 못하도록 '물리적 단열'을 병행해야 시너지 효과가 폭발합니다. 주택 열 손실의 40% 이상은 창호(유리창과 샷시 틈새)를 통해 일어납니다.<br><br>
+첫째, 창문 유리에 '에어캡(뽁뽁이)'을 부착하면 유리 표면에 공기 단열층이 형성되어 실내 온도가 약 2~3℃ 상승하는 효과가 있습니다. 둘째, 창틀 레일 하부와 문틀 주변에 '방풍 모헤어 테이프'와 '풍지판'을 부착하여 황소바람처럼 들이닥치는 외풍을 원천 봉쇄해야 합니다.<br><br>
+셋째, 해가 진 저녁에는 바닥까지 길게 내려오는 두꺼운 암막 커튼을 반드시 닫아야 합니다. 커튼은 창문에서 내려오는 차가운 냉기(콜드 드래프트)가 바닥으로 쏟아지는 것을 막아주는 훌륭한 방패가 되어 실내 열을 밤새도록 아늑하게 지켜줍니다.
+</p>
+
+<h2>08 | 온수 온도 설정과 일상 속 가스비 다이어트 실천 꿀팁</h2>
+<p>
+난방뿐만 아니라 주방과 욕실에서 매일 쓰는 '온수 사용 습관'도 가스 요금의 커다란 축을 차지합니다. 많은 가정에서 온도조절기의 온수 온도를 '고(60℃ 이상)'로 맞춰두고 물을 틀었다가, 너무 뜨거워 수전을 찬물 쪽으로 돌려 식혀 쓰는 비효율적인 행동을 반복합니다.<br><br>
+온수 온도를 60℃로 올리려면 보일러가 최대 화력으로 가열하므로 가스 소모가 극심해집니다. 온수 온도는 피부에 닿았을 때 따뜻하고 쾌적한 '중(45~50℃)'으로 고정해 두면 찬물을 섞을 필요 없이 적정 온수가 바로 공급되어 가스비를 10% 이상 절약할 수 있습니다.<br><br>
+또한 샤워기 헤드를 미세 다공형 '절수 샤워기'로 교체하면 수압은 강해지면서 토출되는 온수 유량 자체가 30%가량 줄어들어 물 절약과 가스비 절감을 동시에 달성할 수 있습니다.
+</p>
+
+<h2>09 | 따뜻함은 지키고 난방비는 줄이는 스마트한 겨울나기</h2>
+<p>
+겨울철 난방비 관리는 무조건 추위를 참고 견디는 고통스러운 절약이 아니라, 우리 집의 단열 환경에 맞게 보일러를 가장 똑똑하고 합리적으로 제어하는 기술적인 생활 실무입니다. 외출모드의 함정에 빠지지 않고, 집 구조에 맞춰 실내온도·온돌·예약 모드를 적절히 분기하며, 미세 밸브 조절과 창호 단열을 더한다면 얼마든지 적은 비용으로도 포근한 겨울을 보낼 수 있습니다.<br><br>
+오늘 소개해 드린 보일러 모드별 설정 요령과 배관 점검 팁을 지금 바로 우리 집 온도조절기에 적용해 보세요. 한 달 뒤 고지서에 찍힌 기분 좋은 절감 숫자가 여러분의 겨울을 한층 더 따뜻하고 풍요롭게 만들어 줄 것입니다.
+</p>
+
+<div class="recommend-area">
+  <strong>📌 함께 읽으면 좋은 겨울 주택 설비 & 수리 가이드</strong><br><br>
+  · <a href="../261120/repair_toilet_water_leak_fill_valve_diy_replacement.html">양변기 물 계속 샐 때 부속품 교체 — 필밸브 셀프 교체 vs 업체 출장 비용 비교</a><br>
+  · <a href="../261120/local_incheon_airport_emergency_passport_single_issue_fee_time.html">해외여행 긴급여권(단수여권) 인천공항 당일 발급 조건과 수수료·소요시간 — 영사민원센터 위치와 구비서류</a>
+</div>
+
+<div class="tags">
+  <span class="tag">#보일러난방비절약</span>
+  <span class="tag">#보일러외출모드</span>
+  <span class="tag">#보일러예약모드</span>
+  <span class="tag">#보일러온돌모드</span>
+  <span class="tag">#가스보일러설정</span>
+  <span class="tag">#기름보일러난방비</span>
+  <span class="tag">#난방분배기밸브</span>
+  <span class="tag">#보일러배관공기빼기</span>
+  <span class="tag">#겨울철동파방지</span>
+  <span class="tag">#가스비절약꿀팁</span>
+</div>
+
+</body>
+</html>
